@@ -18,7 +18,7 @@ Un FQDN (sigla en inglés de fully qualified domain name) es un nombre que inclu
 
 ## 4. ¿Que es un servidor y un cliente?
 
-La arquitectura cliente-servidor es un modelo de aplicación distribuida en el que las tareas se reparten entre los proveedores de recursos o servicios, llamados servidores, y los demandantes, llamados clientes. Un cliente realiza peticiones a otro programa, el servidor, quien le da respuesta. Esta idea también se puede aplicar a programas que se ejecutan sobre una sola computadora, aunque es más ventajosa en un sistema operativo multiusuario distribuido a través de una red de computadoras.
+La arquitectura cliente-servidor es un modelo de aplicación distribuida en el que las tareas se reparten entre los **proveedores de recursos o servicios, llamados servidores, y los demandantes, llamados clientes**. Un cliente realiza peticiones a otro programa, el servidor, quien le da respuesta. Esta idea también se puede aplicar a programas que se ejecutan sobre una sola computadora, aunque es más ventajosa en un sistema operativo multiusuario distribuido a través de una red de computadoras.
 
 
 
